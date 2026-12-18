@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 345" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace">
+  <rect width="860" height="345" rx="12" fill="#0F172A" stroke="#334155"/>
+  <circle cx="24" cy="22" r="6" fill="#EF4444"/>
+  <circle cx="44" cy="22" r="6" fill="#F59E0B"/>
+  <circle cx="64" cy="22" r="6" fill="#10B981"/>
+  <text x="86" y="26" font-size="12.5" font-weight="600" fill="#94A3B8">java-oop-blackjack — 실제 JDK 21 컴파일 및 라운드 실행 화면 (BlackJack.Main)</text>
+  <line x1="0" y1="42" x2="860" y2="42" stroke="#1E293B"/>
+  <text x="28" y="68" font-size="12.5" font-weight="700" fill="#34D399">$ javac -d out src/*.java &amp;&amp; java -cp out BlackJack.Main</text>
+  <text x="28" y="92" font-size="12" fill="#E2E8F0">============BLACK JACK============</text>
+  <text x="28" y="110" font-size="12" fill="#E2E8F0">Dealer&#x27;s Card : ( ? ) (SPADES, 6)</text>
+  <text x="28" y="128" font-size="12" fill="#E2E8F0">Gamer&#x27;s Card : (HEARTS, 4) (SPADES, 4)  Total : 8</text>
+  <text x="28" y="146" font-size="12" fill="#E2E8F0">=============Let&#x27;s start!=============</text>
+  <text x="28" y="164" font-size="12" fill="#E2E8F0">1. Hit   2. Stand   3. Double   4.Quit</text>
+  <text x="28" y="182" font-size="12" fill="#E2E8F0">Dealer&#x27;s Card : ( ? ) (SPADES, 6)</text>
+  <text x="28" y="200" font-size="12" fill="#E2E8F0">Gamer&#x27;s Card : (HEARTS, 4) (SPADES, 4) (SPADES, K)  Total : 18</text>
+</svg>
